@@ -1,5 +1,8 @@
 # perf-pulse
 
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blue?logo=anthropic&logoColor=white)](https://claude.ai/code)
+
+
 **Lightweight Python code profiler with flame graphs and hotspot detection.**
 
 Profile any Python script, find the slow parts, generate flame graphs, compare before/after. One dependency (Rich for terminal output), zero config.
